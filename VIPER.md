@@ -31,24 +31,29 @@ VIPER is not the end all of architectures. It solves many problems that arise fr
 # VIPER Layers Explained
 ## Wireframe
 The wireframe is responsible for instantiation and navigation. It is the interface into the VIPER stack. When creating a VIPER stack, you instantiation the wireframe and it instantiates all the other layers and connects them properly. A wireframe constructor could look like this:
+
 ```swift
-override init() {
-                super.init()
+lazy var moduleInteractor = Interactor()
+lazy var modulePresenter = Presenter()
+lazy var moduleView = View()
 
-                let i = Interactor()
-                let p = Presenter()
-                let v = View()
+init() {
+    super.init()
 
-                i.presenter = p
+    let i = moduleInteractor
+    let p = modulePresenter
+    let v = moduleView
 
-                p.interactor = i
-                p.view = v
-                p.wireframe = self
+    i.presenter = p
 
-                v.presenter = p
-        }
+    p.interactor = i
+    p.view = v
+    p.wireframe = self
+
+    v.presenter = p
+}
 ```
-
+The wireframe maintains strong references to module layers so they do not get deallocated. It initializes all of them, and connects each one to the other
 
 # Some Alternative Resources
 There are several blogs and internet sites that explain VIPER and its target benefits with a different perspective. Here are a few:
