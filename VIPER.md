@@ -53,7 +53,22 @@ init() {
     v.presenter = p
 }
 ```
-The wireframe maintains strong references to module layers so they do not get deallocated. It initializes all of them, and connects each one to the other
+The wireframe maintains strong references to module layers so they do not get deallocated. It initializes all of them, and connects each one to the other, correctly.
+
+With navigation, its specifically navigation to the stack or away from the stack. Lets say you want to display a login stack from the home stack of the application. The home wireframe would have been told to present the login stack, and it will call the login's wireframe (which implements the module's interface) presentation method. Something like this:
+
+```swift
+//HomeWireframe.swift
+lazy loginModule: Login = LoginWireframe()
+func presentLogin() {
+    loginModule.present(onViewController: moduleView)
+}
+
+//LoginWireframe.swift
+func present(onViewController viewController: UIViewController) {
+    viewController.present(moduleView, animated: true)
+}
+```
 
 # Some Alternative Resources
 There are several blogs and internet sites that explain VIPER and its target benefits with a different perspective. Here are a few:
