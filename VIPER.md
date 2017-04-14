@@ -70,6 +70,21 @@ func present(onViewController viewController: UIViewController) {
 }
 ```
 
+## Presenter
+WIP
+
+## Interactor
+WIP
+
+## View
+WIP
+
+## Services
+WIP
+
+## Entities
+WIP
+
 # Some Alternative Resources
 There are several blogs and internet sites that explain VIPER and its target benefits with a different perspective. Here are a few:
   - [Brigade’s Experience Using an MVC Alternative](https://medium.com/brigade-engineering/brigades-experience-using-an-mvc-alternative-36ef1601a41f)
