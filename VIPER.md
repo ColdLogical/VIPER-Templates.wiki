@@ -17,7 +17,7 @@ A very simplistic representation would be:
   - Service - retrieves entities
   - Entity - data object
 
-![A VIPER Stack](images/viperStack.png)
+![A VIPER Stack](images/viper_arch_picture.png)
 
 Most connections are two way and each direction is abstracted into an interface. For example:
   - Wireframe talks to the Presenter through the WireframeToPresenterInterface
