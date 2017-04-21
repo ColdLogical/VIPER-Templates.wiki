@@ -1,5 +1,5 @@
 * [VIPER](VIPER)
-* Layers Explained
+* Layers
   * [Wireframe](Wireframe)
   * [View](View)
   * [Presenter](Presenter)
