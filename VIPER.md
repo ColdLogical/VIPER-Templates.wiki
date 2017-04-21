@@ -10,7 +10,7 @@ Main Goals Of VIPER:
   - Make code easy to test
 
 A very simplistic representation would be:
-  - Wireframe (Router) - instantiation and navigation
+  - [Wireframe (Router) - instantiation and navigation](Wireframe)
   - Presenter - business logic
   - Interactor - data logic
   - View - user interface
