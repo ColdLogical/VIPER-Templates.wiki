@@ -41,29 +41,3 @@ func userTappedLogin(withUsername username: String, andPassword password: String
 }
 ```
 Here, the `View` tells the [[Presenter]] of the user event, and communicates the information that it gathered (username and password). The [[Presenter]] then decides what to do with the user event. Notice this flow isn't initiating a login call to the backend. It is just notifying the [[Presenter]] of the user event.
-
-#### Communicating with the Presenter
-So the `loginService` succeeded, and the success block of the [Service](Services) is ran, and now this information needs to be conveyed to the [[Presenter]].
-```swift
-//Interactor.swift
-func loggedIn(withUser: user) {
-     presenter.logginSucceeded()
-}
-```
-
-#### Communicating with a DataStore
-So what if instead of calling a [Service](Services), you instead want to get information from some sort of data manager like Realm? Lets say we are making a jogging application that records the user's jogging sessions.
-```swift
-//Presenter.swift
-func beganPresenting() {
-    interactor.fetchJogs()
-}
-
-//Interactor.swift
-func fetchJogs() {
-    let realm = try! Realm()
-    let allJogs = realm.objects(Jog.self)
-    presenter.fetchedJogs(Array(allJogs))
-}
-```
-Notice the interface to the `Interactor` from the [[Presenter]] is the same as if the `Interactor` was going to call a [Service](Services). The [[Presenter]] has no idea how the `Interactor` fetches jogs (or logs in the user). The `Interactor` is responsible for this interaction.
