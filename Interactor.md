@@ -35,3 +35,20 @@ func loggedIn(withUser: user) {
      presenter.logginSucceeded()
 }
 ```
+
+#### Communicating with a DataStore
+So what if instead of calling a [Service](Services), you instead want to get information from some sort of data manager like Realm? Lets say we are making a jogging application that records the user's jogging sessions.
+```swift
+//Presenter.swift
+func beganPresenting() {
+    interactor.fetchJogs()
+}
+
+//Interactor.swift
+func fetchJogs() {
+    let realm = try! Realm()
+    let allJogs = realm.objects(Jog.self)
+    presenter.fetchedJogs(Array(allJogs))
+}
+```
+Notice the interface to the `Interactor` from the [[Presenter]] is the same as if the `Interactor` was going to call a [Service](Services). The [[Presenter]] has no idea how the `Interactor` fetches jogs (or logs in the user). The `Interactor` is responsible for this interaction.
