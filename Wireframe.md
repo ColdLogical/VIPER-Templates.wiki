@@ -29,15 +29,15 @@ With navigation, its specifically navigation to the stack or away from the stack
 lazy loginModule: Login = LoginWireframe()
 func presentLogin() {
     loginModule.present(onViewController: moduleView)
-    // Here, you could also notify the presenter that the stack 
-    //    began presenting, but for login, there is no initial setup 
-    //    for this to be needed since the text fields will be empty
-    // presenter.beganPresenting()
 }
 
 //LoginWireframe.swift
 func present(onViewController viewController: UIViewController) {
     viewController.present(moduleView, animated: true)
+    // Here, you could also notify the presenter that the stack 
+    //    began presenting, but for login, there is no initial setup 
+    //    for this to be needed since the text fields will be empty
+    // presenter.beganPresenting()
 }
 ```
 The home wireframe has been told to present the login stack (from the `HomePresenter`). This function calls the login's wireframe, which implements the module's interface protocol, presentation method. The login's wireframe implements the presentation method by telling the view controller that is passed in to present the login module's view controller.
