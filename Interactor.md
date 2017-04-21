@@ -25,4 +25,13 @@ func login(withUserName username: String, andPassword password: String) {
         })
 }
 ```
-Here, the `Interactor` is told to login with the username and password by the [[Presenter]].
+Here, the `Interactor` is told to login with the username and password by the [[Presenter]]. The `Interactor` knows that it needs to make a call to the `loginService` to login the user and get the `user` object from the web service. It can then implement the `success` and `failure` completion blocks as it needs to.
+
+#### Communicating with the Presenter
+So the `loginService` succeeded, and the success block of the [Service](Services) is ran, and now this information needs to be conveyed to the [[Presenter]].
+```swift
+//Interactor.swift
+func loggedIn(withUser: user) {
+     presenter.logginSucceeded()
+}
+```
