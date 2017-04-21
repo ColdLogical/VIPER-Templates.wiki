@@ -49,7 +49,7 @@ The interactor will tell the presenter of the success, and the presenter decides
 What if the login failed? Maybe the username doesn't exist, or the password was incorrect.
 ```swift
 //Interactor.swift
-func failedLoggingIn(withError error: Error) {
+func failedLogin(withError error: Error) {
     presenter.loginFailed(withError: error)
 }
 
