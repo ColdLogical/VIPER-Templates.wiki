@@ -11,11 +11,11 @@ Main Goals Of VIPER:
 
 A very simplistic representation would be:
   - [Wireframe (Router) - instantiation and navigation](Wireframe)
-  - Presenter - business logic
-  - Interactor - data logic
-  - View - user interface
-  - Service - retrieves entities
-  - Entity - data object
+  - [Presenter - business logic](Presenter)
+  - [Interactor - data logic](Interactor)
+  - [View - user interface](View)
+  - [Service - retrieves entities](Service)
+  - [Entity - data object](Entities)
 
 ![A VIPER Stack](images/viper_arch_picture.png)
 
