@@ -34,7 +34,7 @@ The view layer will tell the presenter of the user event, and pass the related i
 Lets say the service succeeded, and the module now needs to tell the delegate the user has been logged in.
 ```swift
 //Interactor.swift
-func loginSuccessHandler(withUser user: User) {
+func loggedIn(withUser user: User) {
     presenter.loginSucceeded()
 }
 
@@ -49,7 +49,7 @@ The interactor will tell the presenter of the success, and the presenter decides
 What if the login failed? Maybe the username doesn't exist, or the password was incorrect.
 ```swift
 //Interactor.swift
-func loginFailureHandler(withError error: Error) {
+func failedLoggingIn(withError error: Error) {
     presenter.loginFailed(withError: error)
 }
 
