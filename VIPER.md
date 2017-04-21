@@ -28,21 +28,6 @@ The abstracted interfaces provide us with a way to easily conform to the interfa
 # What VIPER Is NOT
 VIPER is not the end all of architectures. It solves many problems that arise from MVC, but sometimes the technology of our IDE's doesn't mix well (ex: storyboards and segues). If you see a way to improve VIPER, please be vocal, we want it to improve!
 
-## View
-WIP
-
-## Presenter
-
-
-## Interactor
-WIP
-
-## Services
-WIP
-
-## Entities
-WIP
-
 # Some Alternative Resources
 There are several blogs and internet sites that explain VIPER and its target benefits with a different perspective. Here are a few:
   - [Brigade’s Experience Using an MVC Alternative](https://medium.com/brigade-engineering/brigades-experience-using-an-mvc-alternative-36ef1601a41f)
