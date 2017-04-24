@@ -1,11 +1,11 @@
 Wiki Contents
 * [[VIPER]] - An overview of VIPER
 * The VIPER Layers Explained
-  * [[Wireframe]]
-  * [[Presenter]]
-  * [[View]]
-  * [[Interactor]]
-  * [[Services]]
-  * [[Entities]]
+  * [[Wireframe]] - instantiation and navigation
+  * [[Presenter]] - business logic
+  * [[View]] - user interface
+  * [[Interactor]] - data logic
+  * [[Services]] - web endpoint interactions
+  * [[Entities]] - data objects
 * [[Using the Templates]] - how to use the templates to create your VIPER stacks
 * [[Organizing the Stack]] - one way of organizing the VIPER files in an Xcode project
