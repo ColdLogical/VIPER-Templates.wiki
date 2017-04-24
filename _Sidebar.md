@@ -8,3 +8,4 @@
   * [[Entities]]
 * [[Using the Templates]]
 * [[Organizing the Stack]]
+* [[What do the Templates Create?]]
