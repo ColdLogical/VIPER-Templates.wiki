@@ -7,4 +7,4 @@ Wiki Contents
   * [[Interactor]]
   * [[Services]]
   * [[Entities]]
-* [[Using the Templates]]
+* [[Using the Templates]] - how to use the templates to create your VIPER stacks
