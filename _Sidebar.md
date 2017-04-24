@@ -1,5 +1,4 @@
 * [[VIPER]]
-* Layers
   * [[Wireframe]]
   * [[View]]
   * [[Presenter]]
