@@ -4,7 +4,7 @@ The [[VIPER]] Templates create a large amount of files for just two templates. I
 
 ## List of Files
 
-Below is the list of files created by the templates. Their names should be self explanatory, but some context is added to files that may not be instantly understood. If there is anything that is confusing, please let me know and I will do my best to clarify.
+Below is the list of files created by the templates. The filenames were created such that they should be self explanatory of the intent of the file. However, some context is added to files that may not be instantly understood. If there is anything that is confusing, please let me know and I will do my best to clarify.
 
 ### VIPER Template
 
