@@ -7,6 +7,7 @@
   * [[Services]]
   * [[Entities]]
 * [[Installation Troubleshooting]]
+* [[Updating]]
 * [[Using the Templates]]
 * [[Organizing the Stack]]
 * [[What are These?]]
