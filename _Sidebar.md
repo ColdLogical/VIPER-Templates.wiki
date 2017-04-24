@@ -6,6 +6,7 @@
   * [[Interactor]]
   * [[Services]]
   * [[Entities]]
+* [[Installation Troubleshooting]]
 * [[Using the Templates]]
 * [[Organizing the Stack]]
 * [[What are These?]]
