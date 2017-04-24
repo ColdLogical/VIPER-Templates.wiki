@@ -1,6 +1,6 @@
 Once the templates are installed, using them is very easy. Here is a short video showing you how:
 
-[![VIPER - Creating a VIPER Stack](http://i.imgur.com/JEuhQpV.png)](https://www.youtube.com/watch?v=RLrOUUecjGI "VIPER - Creating a VIPER Stack")
+[![VIPER - Creating a VIPER Stack](http://i.imgur.com/JEuhQpV.png)](https://www.youtube.com/watch?v=CicdKYgzUDw "VIPER - Creating a VIPER Stack")
 
 
 1. Open an Xcode project
