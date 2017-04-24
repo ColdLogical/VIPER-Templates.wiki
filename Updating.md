@@ -16,4 +16,4 @@ Since the templates are constantly being updated and improved, you will want the
 1. `git pull`
 1. All done!
 
-Since the install script creates symbolic links to the templates files, change the files will instantly reflect in Xcode, so updating the repository with a pull from Git will update all your templates instantly as well!
+Since the install script creates symbolic links to the templates files, changing the files will instantly reflect in Xcode. So updating the repository with a `pull` from Git will update all your templates instantly as well!
