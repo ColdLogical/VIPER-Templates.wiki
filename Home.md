@@ -9,4 +9,4 @@ Wiki Contents
   * [[Entities]] - data objects
 * [[Using the Templates]] - how to use the templates to create your VIPER stacks
 * [[Organizing the Stack]] - one way of organizing the VIPER files in an Xcode project
-* [[What do the Templates Create?]] - an general description of the resulting files created by the templates
+* [[What are These?]] - an general description of the resulting files created by the templates
