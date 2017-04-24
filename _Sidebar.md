@@ -7,3 +7,4 @@
   * [[Services]]
   * [[Entities]]
 * [[Using the Templates]]
+* [[Organizing the Stack]]
