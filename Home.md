@@ -7,6 +7,7 @@ Wiki Contents
   * [[Interactor]] - data logic
   * [[Services]] - web endpoint interactions
   * [[Entities]] - data objects
+* [[Installation Troubleshooting]] - a few possible problems and solutions with installing the templates
 * [[Using the Templates]] - how to use the templates to create your VIPER stacks
 * [[Organizing the Stack]] - one way of organizing the VIPER files in an Xcode project
 * [[What are These?]] - a general description of the files created by the templates
