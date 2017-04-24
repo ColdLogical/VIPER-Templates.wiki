@@ -25,6 +25,72 @@ When the [[Presenter]] receives jogs in someway, it then knows it needs to tell 
 
 What if you wanted to change this implementation to use a `UICollectionView`? The `display(jogs:)` function would stay the same, and the [[Presenter]]/[[Interactor]]/[[Wireframe]] would never need to be touched. You could create a new `View` object that conforms to the same `PresenterToViewInterface`, but this one uses a `UICollectionView` implementation. Then this new `View` is just dropped into the place and you're all done!
 
+#### Using View Objects
+A big key of the [[VIPER]] architecture is being able to easily change layers without them affecting others. So what if we changed the `Jog` object to something like a `Run` object? Consequently, we would need to change all the layers of the [[VIPER]] stack to use this new `Run` object interface. What would be a better way?
+
+We could create a data object that is specifically for this `View` layer that has only the fields we require to display. Lets say this `View` only needs to display the distance, date, and time of the `Jog`.
+```swift
+//Jog.swift
+class Jog {
+    var date: Date?
+    var distance: Double?
+    var location: Location?
+    var time: Int?
+    var user: User?
+}
+
+//ViewObject.swift
+class ViewObject {
+    var date: Date?
+    var distance: Double?
+    var time: Int?
+    
+    // Initializers
+    init(fromJog jog: Jog) {
+        date = jog.date
+        distance = jog.distance
+        time = jog.time
+    }
+}
+
+//View.swift
+func display(viewObjects newViewObjects: [ViewObject]) {
+    viewObjects = newViewObjects
+    tableView.reloadData()
+}
+```
+Easy enough, right? Ok, now the backend starts returning `Run` objects. All we need to do is make the `ViewObject` have an `init(fromRun:)`
+```swift
+//Run.swift
+class Run {
+    var date: Date?
+    var distance: Double?
+    var endTime: Date?
+    var location: Location?
+    var startTime: Date?
+    var user: User?
+}
+
+//ViewObject.swift
+class ViewObject {
+    var date: Date?
+    var distance: Double?
+    var time: Int?
+    
+    // Initializers
+    init(fromJog jog: Jog) {
+        // fromJog implementation
+    }
+    
+    init(fromRun run: Run) {
+        date = run.date
+        distance = run.distance
+        time = run.endTime - run.startTime
+    }
+}
+```
+All done! The `View` can keep using the same `ViewObject` to display the UI, and nothing needs to be changed on the `View` layer to handle this new data type.
+
 #### Communicating with a Presenter
 Ok, now lets say your user wants to login to the application, so the `View` is displaying two text fields, one for username entry, and the other for password. The user types in their username and password, then presses a `Login` button.
 ```swift
