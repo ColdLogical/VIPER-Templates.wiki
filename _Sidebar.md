@@ -6,3 +6,4 @@
   * [[Interactor]]
   * [[Services]]
   * [[Entities]]
+* [[Using the Templates]]
