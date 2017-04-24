@@ -1,9 +1,10 @@
 Wiki Contents
-* [VIPER](VIPER) - An overview of VIPER
-* Layers Explained
-  * [Wireframe](Wireframe)
-  * [View](View)
-  * [Presenter](Presenter)
-  * [Interactor](Interactor)
-  * [Services](Services)
-  * [Entities](Entities)
+* [[VIPER]] - An overview of VIPER
+* The VIPER Layers Explained
+  * [[Wireframe]]
+  * [[Presenter]]
+  * [[View]]
+  * [[Interactor]]
+  * [[Services]]
+  * [[Entities]]
+* [[Using the Templates]]
