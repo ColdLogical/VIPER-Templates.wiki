@@ -2,7 +2,7 @@ These templates create fully configured, and tested, base VIPER stacks in either
 
 The [[VIPER]] Templates create a large amount of files for just two templates. Its probably something you aren't used too, and can be a bit overwhelming if you're just getting into [[VIPER]]. However, understand that a lot of time, effort, and thought has gone into each of these files and their structure. 
 
-##List of Files
+## List of Files
 
 Below is the list of files created by the templates. Their names should be self explanatory, but some context is added to files that may not be instantly understood. If there is anything that is confusing, please let me know and I will do my best to clarify.
 
