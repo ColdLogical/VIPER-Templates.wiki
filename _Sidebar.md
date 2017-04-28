@@ -5,6 +5,7 @@
   * [[Interactor]]
   * [[Services]]
   * [[Entities]]
+* [[Installing]]
 * [[Installation Troubleshooting]]
 * [[Updating]]
 * [[Using the Templates]]
