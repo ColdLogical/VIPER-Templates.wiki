@@ -7,6 +7,7 @@ Wiki Contents
   * [[Interactor]] - data logic
   * [[Services]] - web endpoint interactions
   * [[Entities]] - data objects
+* [[Installing]] - how to install the templates in less than a minute
 * [[Installation Troubleshooting]] - a few possible problems and solutions with installing the templates
 * [[Updating]] - how to update with new changes to the templates
 * [[Using the Templates]] - how to use the templates to create your VIPER stacks
