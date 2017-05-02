@@ -11,3 +11,4 @@
 * [[Using the Templates]]
 * [[Organizing the Stack]]
 * [[What are These?]]
+* [[Alternative Resources]]
