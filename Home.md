@@ -1,5 +1,6 @@
 Wiki Contents
 * [[VIPER]] - An overview of VIPER
+* [[Creating a VIPER Stack]] - step by step process of creating an example VIPER stack
 * The VIPER Layers Explained
   * [[Wireframe]] - instantiation and navigation
   * [[Presenter]] - business logic
