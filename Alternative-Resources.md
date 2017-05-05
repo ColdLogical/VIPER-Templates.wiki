@@ -11,7 +11,7 @@ VIPER isn't an industry standard. Just as there is no one way to implement MVC o
   - [Architecting iOS Apps with VIPER](https://www.objc.io/issues/13-architecture/viper/)
 
   Differences:
-  - Uses original vocabulary. Makes it very difficult to start with VIPER as you have to now all the vocabulary to get a decent understand of what is happening. For example: `Their View.eventHandler = Our View.presenter`
+  - Uses original vocabulary. Makes it very difficult to start with VIPER as you have to now all the vocabulary to get a decent understand of what is happening. For example: their `View.eventHandler` = our `View.presenter`
   - Examples are Objective-C. This ends up with them using PONSOs instead of base objects, but their intent is the same: Have very simple data structures to represent [[Entities]]
 
 # An Architecture Exploration
