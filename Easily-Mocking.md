@@ -141,3 +141,5 @@ A quick change to the `presenter` call and we are good to go!
 ```swift
 presenter.userTappedLogin(withUsername: username, andPassword: password)
 ```
+
+Run the unit tests again and they should pass without problems.
