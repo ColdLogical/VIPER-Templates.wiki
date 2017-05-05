@@ -14,5 +14,5 @@ Wiki Contents
 * [[Using the Templates]] - how to use the templates to create your VIPER stacks
 * [[Organizing the Stack]] - one way of organizing the VIPER files in an Xcode project
 * [[What are These?]] - a general description of the files created by the templates
-* [[Easily Mocking]] - short guide showing you how to use the mock files for testing
+* [[Mocking Made Easy]] - short guide showing you how to use the mock files for testing
 * [[Alternative Resources]] - some other perspectives and implementations of VIPER
