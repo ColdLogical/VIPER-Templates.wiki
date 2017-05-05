@@ -87,7 +87,7 @@ extension ViewToPresenterInterfaceMock: ViewToPresenterInterface {
     }
 }
 ```
-Great, everything conforms to the protocols we need them to, the [[View]] tests are injecting the mocked `ViewToPresenterInterface`, and we everything compiles. However, we still have our failing test because we haven't implemented the functionality yet.
+Great, everything conforms to the protocols we need them to, the [[View]] tests are injecting the mocked `ViewToPresenterInterface`, and everything compiles. However, we still have our failing test because we haven't implemented the functionality yet.
 
 ```swift
 //View.swift
