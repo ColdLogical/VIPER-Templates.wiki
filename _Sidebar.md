@@ -11,5 +11,5 @@
 * [[Using the Templates]]
 * [[Organizing the Stack]]
 * [[What are These?]]
-* [[Easily Mocking]]
+* [[Mocking Made Easy]]
 * [[Alternative Resources]]
