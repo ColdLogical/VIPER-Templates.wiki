@@ -20,4 +20,4 @@ The below examples use an applications directory with multiple Xcodes that looks
 ## Command Line
 Alternatively, you can input the path to your Xcode.app as a command line argument
 
-![Command Line Inputting the Xcode Path](images/install-coandLine.png)
+![Command Line Inputting the Xcode Path](images/install-commandLine.png)
