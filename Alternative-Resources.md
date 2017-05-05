@@ -4,8 +4,8 @@ VIPER isn't an industry standard. Just as there is no one way to implement MVC o
   - [Brigade’s Experience Using an MVC Alternative](https://medium.com/brigade-engineering/brigades-experience-using-an-mvc-alternative-36ef1601a41f)
 
   Differences:
-  - Brigade has an additional `DataManager` layer. In practice this ends up turning the [[Interactor]] into a pass through layer. In our version, the [[Interactor]] interacts with `Services` directly.
   - Uses original vocabulary. Makes it very difficult to start with VIPER as you have to now all the vocabulary to get a decent understand of what is happening. For example: their `View.eventHandler` = our `View.presenter`
+  - Brigade has an additional `DataManager` layer. In practice this ends up turning the [[Interactor]] into a pass through layer. In our version, the [[Interactor]] interacts with `Services` directly.
 
 # Mutual Mobile (Original Authors)
   - [Architecting iOS Apps with VIPER](https://www.objc.io/issues/13-architecture/viper/)
