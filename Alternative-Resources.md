@@ -17,3 +17,7 @@ VIPER isn't an industry standard. Just as there is no one way to implement MVC o
 # An Architecture Exploration
 This post is more of an exploration of many different architectures. It has decent break downs of each with explanations. Very useful to get some exposure to lots of different architectures.
   - [iOS Architecture Patterns](https://medium.com/ios-os-x-development/ios-architecture-patterns-ecba4c38de52)
+
+# Devil's Advocate
+A good post that discusses some real concerns with VIPER and over architecting in general. I have listed it here mostly to really emphasize that VIPER isn't perfect.
+  - [Why VIPER is a bad choice for your next application](https://medium.com/@Pr0Ger/why-viper-is-a-bad-choice-for-your-next-application-725f4e16fbee)
